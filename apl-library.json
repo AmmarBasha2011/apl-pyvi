@@ -1,20 +1,20 @@
 {
-  "name": "pyvi",
-  "package": "pyvi",
-  "version": "1.0.0",
-  "title": "مكتبة pyvi — مكتبة pyvi للغة APL للغة APL",
-  "description": "مكتبة pyvi للغة APL. كلمات عربية للغة APL تلف حزمة pyvi.",
-  "entry": "pyvi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyvi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyvi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyvi"
+ "name": "pyvi",
+ "package": "pyvi",
+ "version": "1.0.0",
+ "title": "مكتبة pyvi للغة APL",
+ "description": "مكتبة pyvi للغة APL. كلمات عربية للغة APL تلف حزمة pyvi.",
+ "entry": "pyvi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyvi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyvi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyvi"
 }
