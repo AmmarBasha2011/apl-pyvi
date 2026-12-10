@@ -3,7 +3,7 @@
  "package": "pyvi",
  "version": "1.0.0",
  "title": "مكتبة pyvi للغة APL",
- "description": "مكتبة pyvi للغة APL. كلمات عربية للغة APL تلف حزمة pyvi.",
+ "description": "أدوات معالجة اللغة الفيتنامية بأسماء عربية: التشكيل والتقطيع والوسوم.",
  "entry": "pyvi_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
